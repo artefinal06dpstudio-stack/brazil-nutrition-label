@@ -4,6 +4,8 @@
 
 ### Intelligent Multi-Country Nutrition Label Generator & Food Analysis Platform
 
+> Adaptação brasileira do projeto original [NutriLabe](https://github.com/SaiAmarKoduru/NutriLabe), de [Sai Amar Koduru](https://github.com/SaiAmarKoduru), com a tabela nutricional brasileira (Anvisa — RDC nº 429/2020 e IN nº 75/2020) adicionada. Projeto original: https://github.com/SaiAmarKoduru/NutriLabe
+
 Generate regulation-compliant nutrition labels, analyze recipes, detect allergens, classify dietary suitability, visualize nutrition insights, and evaluate food quality — all in one place.
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)
@@ -277,8 +279,8 @@ NutriLabe currently supports nutrition labeling standards from:
 
 ## 🇧🇷 Brazilian format (added in this adaptation)
 
-This repository is an adaptation of the original NutriLabe project by
-Sai Amar Koduru (MIT License, see LICENSE) with the Brazilian nutrition
+This repository is an adaptation of the original [NutriLabe](https://github.com/SaiAmarKoduru/NutriLabe) project by
+[Sai Amar Koduru](https://github.com/SaiAmarKoduru) (MIT License, see LICENSE) with the Brazilian nutrition
 label added, following Anvisa's RDC nº 429/2020 and IN nº 75/2020:
 
 - "INFORMAÇÃO NUTRICIONAL" table with columns per 100 g/ml and per
@@ -358,7 +360,7 @@ Feel free to open an Issue.
 
 # 👨‍💻 Developer
 
-**Sai Amar Koduru**
+**[Sai Amar Koduru](https://github.com/SaiAmarKoduru)**
 
 Computer Science Engineering Student
 
